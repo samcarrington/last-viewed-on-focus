@@ -1,0 +1,10 @@
+{
+  "id": "last-viewed-on-focus",
+  "name": "Last Viewed On Focus",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Updates frontmatter `last_viewed` whenever you focus a tab / switch to a note leaf.",
+  "author": "Sam Carrington",
+  "authorUrl": "https://gwawr.uk/",
+  "isDesktopOnly": false
+}
